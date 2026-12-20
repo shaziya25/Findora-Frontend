@@ -1,0 +1,354 @@
+
+/* ==============================
+   FINDORA NAVBAR
+================================ */
+
+.navbar {
+    width: 100%;
+    min-height: 80px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #e9edf3;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.035);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+/* LOGO */
+
+.navbar-logo {
+    font-size: 29px;
+    font-weight: 800;
+    color: #142d55;
+    text-decoration: none;
+    letter-spacing: -1.2px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.navbar-logo span {
+    color: #3478e5;
+}
+
+/* MAIN NAVIGATION */
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 27px;
+    flex: 1;
+}
+
+.navbar-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #45546a;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+    color: #3478e5;
+}
+
+/* RIGHT SIDE */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 19px;
+    flex-shrink: 0;
+}
+
+/* CHAT AND NOTIFICATION ICONS */
+
+.navbar-action-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+
+    color: #58369a;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.navbar-action-link:hover,
+.navbar-action-link.active {
+    background: #f1ebff;
+    color: #6039ad;
+}
+
+/* UNREAD BADGE */
+
+.navbar-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+
+    min-width: 18px;
+    height: 18px;
+    padding: 0 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e5484d;
+    color: white;
+    border: 2px solid white;
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* ADMIN NAVIGATION */
+
+.admin-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 0 17px;
+    border-left: 1px solid #e8eaf0;
+    border-right: 1px solid #e8eaf0;
+}
+
+.admin-nav-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    padding: 9px 10px;
+    border-radius: 8px;
+
+    color: #514078;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 650;
+
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.admin-nav-links a:hover,
+.admin-nav-links a.active {
+    background: #f1edfa;
+    color: #663bb0;
+}
+
+/* PROFILE */
+
+.navbar-profile-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 10px 13px;
+    border-radius: 9px;
+
+    color: #34445b;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 650;
+
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.navbar-profile-link:hover,
+.navbar-profile-link.active {
+    background: #edf3ff;
+    color: #3478e5;
+}
+
+/* LOGIN AND REGISTER */
+
+.navbar-login,
+.navbar-register {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 10px 16px;
+    border-radius: 9px;
+
+    font-size: 13px;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.2s ease;
+}
+
+.navbar-login {
+    color: #3478e5;
+    background: #edf3ff;
+}
+
+.navbar-login:hover {
+    background: #dce9ff;
+}
+
+.navbar-register {
+    color: white;
+    background: #3478e5;
+}
+
+.navbar-register:hover {
+    background: #2464c7;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1250px) {
+    .navbar {
+        padding: 15px 3%;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .navbar-links {
+        gap: 17px;
+    }
+
+    .navbar-actions {
+        gap: 12px;
+    }
+
+    .admin-nav-links {
+        gap: 7px;
+        padding: 0 9px;
+    }
+
+    .admin-nav-links a {
+        font-size: 11px;
+        padding: 8px 6px;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .navbar-logo {
+        margin-right: auto;
+    }
+
+    .navbar-links,
+    .navbar-actions {
+        flex-wrap: wrap;
+    }
+
+    .navbar-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        padding-top: 10px;
+        border-top: 1px solid #eee;
+    }
+
+    .navbar-actions {
+        margin-left: auto;
+    }
+
+    .admin-nav-links {
+        flex-wrap: wrap;
+        border: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 13px 4%;
+        gap: 12px;
+    }
+
+    .navbar-logo {
+        font-size: 25px;
+    }
+
+    .navbar-links {
+        gap: 12px 19px;
+    }
+
+    .navbar-links a {
+        font-size: 12px;
+    }
+
+    .navbar-actions {
+        gap: 8px;
+    }
+
+    .admin-nav-links {
+        width: 100%;
+        order: 3;
+        justify-content: center;
+        padding: 5px 0;
+    }
+
+    .admin-nav-links a {
+        font-size: 11px;
+    }
+
+    .navbar-profile-link {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+
+.navbar-action-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-badge {
+    position: absolute;
+    top: -8px;
+    right: -9px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e53935;
+    color: white;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1;
+    border: 2px solid white;
+}

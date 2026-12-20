@@ -1,0 +1,167 @@
+
+.admin-users-page {
+    padding: 35px;
+    min-height: 85vh;
+}
+
+.admin-users-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.admin-users-header h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.admin-users-header p {
+    color: #777;
+}
+
+.refresh-users-btn,
+.user-action-btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.refresh-users-btn {
+    background: #eee8ff;
+    color: #6335a5;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.users-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.user-stat {
+    padding: 22px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 2px 12px #0000000d;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.user-stat svg {
+    color: #7546bb;
+    width: 30px;
+    height: 30px;
+}
+
+.user-stat h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+.user-stat p {
+    margin: 5px 0 0;
+    color: #777;
+}
+
+.users-table-wrapper {
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px #0000000d;
+}
+
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.users-table th,
+.users-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.users-table th {
+    background: #f8f6fc;
+    color: #555;
+}
+
+.role-badge,
+.account-status {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.role-badge.admin {
+    background: #eee4ff;
+    color: #7139b5;
+}
+
+.role-badge.user {
+    background: #e9f1ff;
+    color: #3264a8;
+}
+
+.account-status.active {
+    background: #e1f7e9;
+    color: #21834a;
+}
+
+.account-status.inactive {
+    background: #ffe5e5;
+    color: #c0392b;
+}
+
+.user-action-btn.deactivate {
+    background: #ffe5e5;
+    color: #bd3030;
+}
+
+.user-action-btn.activate {
+    background: #e1f7e9;
+    color: #21834a;
+}
+
+.protected-admin {
+    color: #777;
+    font-size: 13px;
+}
+
+.users-message,
+.users-error {
+    text-align: center;
+    padding: 30px;
+}
+
+.users-error {
+    color: #c0392b;
+}
+
+@media (max-width: 700px) {
+    .admin-users-page {
+        padding: 18px;
+    }
+
+    .users-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-users-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,370 @@
+
+/* Main Container */
+
+.browse-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 30px;
+}
+
+/* Header */
+
+.browse-header {
+    margin-bottom: 30px;
+}
+
+.browse-eyebrow {
+    color: #2563eb !important;
+    font-size: 12px !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px !important;
+}
+
+.browse-header h1 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.browse-header p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Search and Filters */
+
+.browse-toolbar {
+    margin-bottom: 28px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 650px;
+    height: 52px;
+    padding: 0 17px;
+    margin-bottom: 16px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 11px;
+    color: #64748b;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-container:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.search-container input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0 4px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #172554;
+    font-size: 15px;
+}
+
+.search-container input::placeholder {
+    color: #94a3b8;
+}
+
+.browse-search-clear {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #64748b;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.browse-search-clear:hover {
+    background: #f1f5f9;
+    color: #172554;
+}
+
+/* Filters */
+
+.browse-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.filter-container {
+    display: flex;
+}
+
+.filter-container select {
+    min-width: 180px;
+    height: 45px;
+    padding: 0 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #334155;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.filter-container select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.browse-results-count {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.browse-results-count strong {
+    color: #172554;
+}
+
+/* Items Grid */
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* Item Card */
+
+.item-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.item-image,
+.no-image {
+    width: 100%;
+    height: 190px;
+}
+
+.item-image {
+    display: block;
+    object-fit: cover;
+}
+
+.no-image {
+    background: #f1f5f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #94a3b8;
+}
+
+.no-image p {
+    margin-top: 9px;
+}
+
+.item-card-content {
+    padding: 20px;
+}
+
+/* Lost / Found Status */
+
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.status-lost {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.status-found {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* Tracking Status */
+
+.tracking-status-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 8px 0 14px;
+}
+
+.tracking-status-display > span:first-child {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.tracking-badge {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.tracking-badge.active {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.tracking-badge.reported_to_police {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tracking-badge.handed_over {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.tracking-badge.returned {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* Item Information */
+
+.item-card h3 {
+    color: #172554;
+    font-size: 20px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+.item-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+
+.item-information {
+    display: grid;
+    gap: 9px;
+}
+
+.item-information p {
+    color: #64748b;
+    margin: 0;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Chat Button */
+
+.chat-owner-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.chat-owner-btn:hover {
+    background: #1d4ed8;
+}
+
+/* Empty and Loading States */
+
+.browse-message,
+.browse-empty {
+    text-align: center;
+    padding: 45px 20px;
+    color: #64748b;
+}
+
+.browse-error {
+    color: #dc2626;
+}
+
+.browse-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+}
+
+.browse-empty h3 {
+    color: #172554;
+    margin: 14px 0 6px;
+}
+
+.browse-empty p {
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .browse-container {
+        padding: 30px 18px;
+    }
+
+    .browse-header h1 {
+        font-size: 27px;
+    }
+
+    .search-container {
+        max-width: 100%;
+        height: 49px;
+    }
+
+    .browse-filters {
+        flex-direction: column;
+    }
+
+    .filter-container,
+    .filter-container select {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+    .items-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .item-card-content {
+        padding: 16px;
+    }
+}

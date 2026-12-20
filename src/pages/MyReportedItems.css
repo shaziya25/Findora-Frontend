@@ -1,0 +1,160 @@
+
+.my-items-page {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.my-items-page h1 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.my-items-page > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.my-items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.my-item-card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.my-item-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.my-item-card h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.my-item-card p {
+    color: #64748b;
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+
+.item-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.item-actions button,
+.edit-item-form button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.item-actions .delete-item-btn {
+    background: #dc2626;
+}
+
+.edit-item-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.edit-item-form input,
+.edit-item-form textarea,
+.edit-item-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.edit-item-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.edit-item-form .cancel-edit-btn {
+    background: #64748b;
+}
+
+
+.my-item-card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.my-item-card select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    color: #1e293b;
+    cursor: pointer;
+}
+
+.tracking-status-display {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+.tracking-status-display > span:first-child {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.tracking-badge {
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.tracking-badge.active {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.tracking-badge.reported_to_police {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.tracking-badge.handed_over {
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+.tracking-badge.returned {
+    background: #dcfce7;
+    color: #166534;
+}
